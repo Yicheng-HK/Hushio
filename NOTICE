@@ -1,0 +1,21 @@
+Hushio
+Copyright 2026 Yicheng-HK
+
+This product includes software and assets derived from or inspired by the following open-source projects and sources:
+
+- compose-miuix-ui/miuix (Apache License 2.0)
+  https://github.com/compose-miuix-ui/miuix
+
+- XMSLEEP (MIT License, Copyright (c) 2025 XMSLEEP)
+  https://github.com/Tosencen/XMSLEEP
+  Built-in audio tracks (CC0 / Pixabay Content License), chime assets, and Hushio brand mark originate from XMSLEEP.
+
+- Tabler Icons v3.31.0 (MIT License)
+  https://github.com/tabler/tabler-icons
+
+- moodist (MIT License)
+  https://github.com/remvze/moodist
+  Remote sound catalog entries reference moodist / CC0 / Pixabay audio sources.
+
+- Open-Meteo (Weather API for optional weather ambience)
+  https://open-meteo.com/
