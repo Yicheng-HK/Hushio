@@ -4,6 +4,16 @@
 
 > A clean-slate pure Android Compose white noise & focus utility aligned with HyperOS 4 Glass and Tabler outline iconography.
 
+## 界面预览
+
+| 白噪音（浅色） | 白噪音（深色） | 正在播放 | 控制中心快捷面板 |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/sounds-light.png" width="200" alt="白噪音浅色模式" /> | <img src="docs/screenshots/sounds-dark.png" width="200" alt="白噪音深色模式" /> | <img src="docs/screenshots/active-sheet.png" width="200" alt="正在播放混音面板" /> | <img src="docs/screenshots/quick-panel.png" width="200" alt="控制中心快捷面板" /> |
+
+| 探索 | 实时噪点与均衡器 | 双耳节拍 |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/explore.png" width="200" alt="探索页" /> | <img src="docs/screenshots/noise-synth.png" width="200" alt="实时噪点与 6 段均衡" /> | <img src="docs/screenshots/binaural.png" width="200" alt="双耳节拍" /> |
+
 ## 主要功能
 
 - **统一白噪音库（128 个音效）**
